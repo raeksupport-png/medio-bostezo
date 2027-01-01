@@ -9,3 +9,4 @@
 | 2026-12-29 | Short | ¿Y si tu móvil se cargara con tus recuerdos? (idea: tu móvil te cobra en recuerdos) | https://app.metricool.com/planner/calendar?blogId=9250436&openWithPostUuid=7461306064245836879 |
 | 2026-12-30 | Short | ¿Y si pudieras pausar una discusión? (idea: puedes pausar una discusión, pero no borrarla) | https://app.metricool.com/planner/calendar?blogId=9250436&openWithPostUuid=2713846024784790637 |
 | 2026-12-31 | Short | ¿Y si tu nevera opinara de lo que comes? (idea: tu nevera opina de lo que comes) | https://app.metricool.com/planner/calendar?blogId=9250436&openWithPostUuid=815498706554146248 |
+| 2027-01-01 | Episodio | ¿Y si el ascensor bajara 1 piso más cada día? (idea: un ascensor baja un piso más cada día) | https://app.metricool.com/planner/calendar?blogId=9250436&openWithPostUuid=3112175782156454483 |
